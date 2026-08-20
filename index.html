@@ -9,7 +9,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body data-theme="dark">
+    <!-- Canvas para efeito de trilha do mouse -->
+    <canvas id="trail-canvas"></canvas>
+
     <header class="navbar">
         <div class="container nav-container">
             <!-- Logo Interativa CTRL com Trilhas RGB no Topo -->
@@ -139,5 +142,6 @@
     </footer>
 
     <script src="function/interactives.js"></script>
+    <script src="function/trail.js"></script>
 </body>
 </html>
